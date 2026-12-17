@@ -97,7 +97,7 @@ export default function Home() {
               key={post._id}
               href={"/post/" + post._id}
             >
-              <div className="border border-gray-200 p-4">
+              <div className="border border-gray-200 p-4 h-full">
                 <Image
                   unoptimized
                   width={600}
@@ -107,7 +107,7 @@ export default function Home() {
                   alt={post.title}
                 />
 
-                <h2 className="text-xl font-semibold mb-2">
+                <h2 className="text-xl font-semibold mb-2 min-h-14">
                   {post.title}
                 </h2>
 
